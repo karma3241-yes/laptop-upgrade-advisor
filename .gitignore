@@ -1,0 +1,5 @@
+Laptop-Advisor-Report.*
+*.log
+.vscode/
+.idea/
+Thumbs.db
