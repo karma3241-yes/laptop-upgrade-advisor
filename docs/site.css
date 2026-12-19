@@ -1,0 +1,151 @@
+/* Laptop Upgrade Advisor - site styles
+   Look: Task Manager's own physics. Graph paper ground, the green disk line,
+   and the heat tint Windows puts behind busy columns. Tint = how much a fix
+   usually helps (same order as the tool's ranking). */
+
+:root{
+  --bg:#f4faf3; --panel:#ffffff; --ink:#101a14; --mut:#41524a;
+  --grid:rgba(46,139,62,.16); --line:#6fae78; --disk:#2a8a3b; --fill:rgba(46,139,62,.16);
+  --heat:#f26b3a; --focus:#0a55c8;
+  --btn:#101a14; --btn-ink:#ffffff;
+  --h5:#f26b3a; --h4:#f79a55; --h3:#fbc66f; --h2:#fde29a; --free:#a8ddb0; --cell-ink:#101a14;
+  --sans:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  --mono:"Cascadia Mono","Cascadia Code",Consolas,ui-monospace,Menlo,monospace;
+  --cond:Bahnschrift,"Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121815; --panel:#0c110e; --ink:#e9f3eb; --mut:#aabcb0;
+    --grid:rgba(120,200,130,.15); --line:#3f7149; --disk:#5fd27a; --fill:rgba(95,210,122,.17);
+    --focus:#8ab8ff; --btn:#e9f3eb; --btn-ink:#101a14;
+  }
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0; font-family:var(--sans); font-size:1.0625rem; line-height:1.65;
+  color:var(--ink); background-color:var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px,transparent 1px),
+    linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:48px 48px;
+}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.08em}
+a:hover{text-decoration-thickness:.18em}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--btn);color:var(--btn-ink);padding:10px 16px;z-index:10;border-radius:6px}
+.skip:focus{top:12px}
+.mono{font-family:var(--mono)}
+.page{max-width:1040px;margin:0 auto;padding:0 22px}
+
+/* ---------- top line ---------- */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 0;font-family:var(--mono);font-size:.85rem}
+.top a{text-decoration:none;font-weight:600;border-bottom:2px solid var(--line)}
+.top a:hover{border-bottom-color:var(--disk)}
+
+/* ---------- hero ---------- */
+h1,h2{font-family:var(--cond);font-variation-settings:"wdth" 80,"wght" 700;font-weight:800;letter-spacing:-.015em;line-height:1.02;margin:0}
+.hero h1{font-size:clamp(2.7rem,8.6vw,6.2rem);margin:34px 0 0;max-width:14ch}
+.hero h1 .sub{display:block;font-size:.44em;font-variation-settings:"wdth" 90,"wght" 600;font-weight:600;letter-spacing:0;margin-top:.5em;color:var(--mut)}
+.lede{font-size:1.2rem;max-width:34em;margin:22px 0 26px}
+.actions{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:0}
+.btn,.cta{
+  display:inline-flex;align-items:center;min-height:52px;padding:0 26px;
+  background:var(--btn);color:var(--btn-ink);font-weight:700;font-size:1.08rem;
+  text-decoration:none;border-radius:4px;border:2px solid var(--btn);
+  box-shadow:5px 5px 0 var(--heat);
+}
+.btn:hover,.cta:hover{box-shadow:2px 2px 0 var(--heat);transform:translate(3px,3px)}
+@media (prefers-reduced-motion:reduce){.btn:hover,.cta:hover{transform:none}}
+.btn,.cta{transition:box-shadow .12s,transform .12s}
+.actions .plain{font-weight:600}
+.trust{font-family:var(--mono);font-size:.82rem;color:var(--mut);margin:20px 0 0}
+
+/* ---------- the stage: 100% numeral cut by the graph ---------- */
+.stage{--n:clamp(8rem,44vw,30rem);margin-top:46px}
+.num{
+  font-family:var(--cond);font-variation-settings:"wdth" 75,"wght" 800;font-weight:800;
+  font-size:var(--n);line-height:.9;height:calc(var(--n) * .9);
+  color:var(--heat);letter-spacing:-.03em;margin:0 0 0 -.05em;white-space:nowrap;overflow:hidden;
+  user-select:none;
+}
+.panel{
+  position:relative;margin-top:calc(var(--n) * -.3);
+  background-color:var(--panel);border:2px solid var(--line);
+  background-image:
+    linear-gradient(var(--grid) 1px,transparent 1px),
+    linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10% 25%;
+}
+.phead{display:flex;justify-content:space-between;gap:12px;padding:8px 12px;border-bottom:2px solid var(--line);font-family:var(--mono);font-size:.8rem;background:var(--panel)}
+.graph{display:block;width:100%;height:clamp(150px,22vw,230px)}
+.graph .area{fill:var(--fill)}
+.graph .ln{fill:none;stroke:var(--disk);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.chip{position:absolute;left:calc(72% + 10px);top:44%;background:var(--btn);color:var(--btn-ink);font-family:var(--mono);font-size:.78rem;font-weight:600;padding:4px 9px;border-radius:3px}
+.caption{font-family:var(--mono);font-size:.78rem;color:var(--mut);margin:10px 0 0}
+@media (prefers-reduced-motion:no-preference){
+  .graph .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .2s ease-out forwards}
+  .graph .area{opacity:0;animation:fade .8s 1.6s forwards}
+  .chip{opacity:0;animation:fade .5s 2.1s forwards}
+}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+
+/* ---------- sections ---------- */
+section{padding:56px 0 8px;border-top:2px solid var(--line);margin-top:56px}
+.hero + .rest section:first-child{margin-top:48px}
+.label{font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+h2{font-size:clamp(1.9rem,4.6vw,2.9rem);margin-bottom:20px}
+p{max-width:40em}
+
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:18px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:baseline;max-width:44em}
+.steps li::before{content:counter(s);font-family:var(--cond);font-variation-settings:"wdth" 75,"wght" 800;font-size:3.6rem;line-height:.9;color:var(--heat)}
+.steps li:nth-child(2)::before{color:var(--h4)} .steps li:nth-child(3)::before{color:var(--disk)}
+.note{color:var(--mut);margin-top:18px}
+
+/* heat list: the tint is the impact, and it is also written out */
+.checks{list-style:none;margin:0;padding:0;border:2px solid var(--line);background:var(--panel)}
+.checks li{display:grid;grid-template-columns:minmax(170px,.9fr) 2.2fr 130px;border-top:2px solid var(--line)}
+.checks li:first-child{border-top:0}
+.checks .nm{padding:14px 16px;font-weight:700}
+.checks .ds{padding:14px 16px;color:var(--mut)}
+.checks .im{padding:14px 12px;font-family:var(--mono);font-size:.85rem;font-weight:700;color:var(--cell-ink);display:flex;align-items:center;justify-content:center;text-align:center;border-left:2px solid var(--line)}
+.im.h5{background:var(--h5)} .im.h4{background:var(--h4)} .im.h3{background:var(--h3)} .im.h2{background:var(--h2)} .im.free{background:var(--free)}
+.legend{font-family:var(--mono);font-size:.85rem;color:var(--mut);margin:10px 0 0;max-width:none}
+@media (max-width:640px){
+  .checks li{grid-template-columns:1fr}
+  .checks .im{border-left:0;border-top:2px solid var(--line);justify-content:flex-start;padding:8px 16px}
+  .chip{display:none}
+}
+
+pre{background:var(--panel);border:2px solid var(--line);padding:16px;overflow:auto;font-family:var(--mono);font-size:.88rem;line-height:1.6;white-space:pre-wrap;margin:14px 0 0;max-width:46em}
+
+.glist{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:44em}
+.glist a{display:block;padding:14px 16px;border:2px solid var(--line);background:var(--panel);text-decoration:none;font-weight:600}
+.glist a::after{content:" \2192";color:var(--heat)}
+.glist a:hover{border-color:var(--disk)}
+
+details{border-top:2px solid var(--line);padding:14px 0;max-width:44em}
+details:last-of-type{border-bottom:2px solid var(--line)}
+summary{font-weight:700;cursor:pointer;padding:2px 0}
+details p{margin:10px 0 0}
+
+footer{margin-top:64px;padding:26px 0 56px;border-top:2px solid var(--line);color:var(--mut);font-size:.92rem}
+footer p{max-width:46em}
+
+/* ---------- guide pages ---------- */
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+.topbar{border-bottom:2px solid var(--line);background:var(--panel)}
+.topbar .wrap{padding-top:14px;padding-bottom:14px;font-family:var(--mono);font-size:.85rem;font-weight:600}
+.topbar a{text-decoration:none;border-bottom:2px solid var(--line)}
+.guide h1{font-size:clamp(2.2rem,6.4vw,3.6rem);margin:38px 0 14px}
+.guide h1::after{content:"";display:block;height:10px;width:min(280px,60%);margin-top:16px;background:linear-gradient(90deg,var(--h5),var(--h4),var(--h3),var(--h2),var(--free))}
+.guide h2{font-size:1.7rem;margin:40px 0 10px}
+.lead{font-size:1.2rem;color:var(--mut)}
+.box{background:var(--panel);border:2px solid var(--line);padding:18px 22px;margin:26px 0;max-width:none}
+.box .cta{margin-top:10px}
+.guide ul{padding-left:1.2em}
+.guide li{margin-bottom:6px}

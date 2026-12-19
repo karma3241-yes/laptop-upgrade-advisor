@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Why is my laptop slow? Free tool tells you what to upgrade - Laptop Upgrade Advisor</title>
 <meta name="description" content="Free, open-source Windows tool that tells you in plain language why your laptop is slow and what to upgrade: SSD, RAM, battery. No install, offline, private.">
 <link rel="canonical" href="https://karma3241-yes.github.io/laptop-upgrade-advisor/">
@@ -12,6 +13,7 @@
 <meta property="og:url" content="https://karma3241-yes.github.io/laptop-upgrade-advisor/">
 <meta property="og:image" content="https://karma3241-yes.github.io/laptop-upgrade-advisor/social.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Laptop Upgrade Advisor","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/license/mit","url":"https://karma3241-yes.github.io/laptop-upgrade-advisor/","downloadUrl":"https://github.com/karma3241-yes/laptop-upgrade-advisor/releases/latest","description":"Read-only Windows tool that explains why a laptop is slow and which upgrade or free fix will help most."}
 </script>
@@ -24,60 +26,68 @@
 {"@type":"Question","name":"What should I do now that Windows 10 support has ended?","acceptedAnswer":{"@type":"Answer","text":"Microsoft ended free support for Windows 10 on October 14, 2025. If your laptop is eligible, upgrade to Windows 11 through Windows Update. If the processor is too old, a lightweight Linux such as Linux Mint Xfce is a free way to keep using it safely."}}
 ]}
 </script>
-<style>
- :root{--ink:#14202e;--mut:#5a6878;--bg:#f5f7fa;--blue:#0f4c81;--green:#1f8f55}
- *{box-sizing:border-box} body{margin:0;font-family:Segoe UI,system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
- .wrap{max-width:780px;margin:0 auto;padding:0 20px}
- header{background:var(--blue);color:#fff;padding:56px 0 48px}
- h1{font-size:2.2rem;line-height:1.2;margin:0 0 12px} header p{font-size:1.2rem;margin:0 0 24px;opacity:.95}
- .btn{display:inline-block;background:#fff;color:var(--blue);font-weight:700;padding:14px 26px;border-radius:10px;text-decoration:none;font-size:1.1rem}
- .btn.alt{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
- .badges{margin-top:18px;font-size:.9rem;opacity:.9}
- section{padding:34px 0} h2{font-size:1.5rem;margin:0 0 12px}
- ol li{margin-bottom:6px} pre{background:#0e1b2a;color:#d7e3f1;padding:16px;border-radius:10px;overflow:auto;font-size:.88rem}
- .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
- .card{background:#fff;border-radius:12px;padding:16px;border:1px solid #e3e8ee}
- .card b{display:block;margin-bottom:4px}
- details{background:#fff;border:1px solid #e3e8ee;border-radius:10px;padding:12px 16px;margin-bottom:10px}
- summary{font-weight:600;cursor:pointer}
- footer{color:var(--mut);font-size:.9rem;padding:30px 0 50px}
- a{color:var(--blue)}
-</style>
 </head>
 <body>
-<header><div class="wrap">
- <h1>Why is your laptop slow?<br>Find out in 10 seconds.</h1>
- <p>A free tool that tells you in plain language what to upgrade or fix on your Windows laptop. No install. No account. Works offline.</p>
- <a class="btn" href="https://github.com/karma3241-yes/laptop-upgrade-advisor/releases/latest">Download (free, Windows)</a>
- <a class="btn alt" href="https://github.com/karma3241-yes/laptop-upgrade-advisor">View source code</a>
- <div class="badges">Open source (MIT) &middot; Read-only &middot; No telemetry &middot; Windows 10 &amp; 11</div>
-</div></header>
+<a class="skip" href="#main">Skip to main content</a>
 
-<main class="wrap">
-<section>
- <h2>How it works</h2>
- <ol>
-  <li>Download the ZIP and unzip it.</li>
-  <li>Double-click <b>Run-Advisor.bat</b>.</li>
-  <li>Read the verdict. A report opens in your browser, ranked by impact, with a rough cost and a "Free" label on fixes that cost nothing.</li>
- </ol>
- <p>If Windows shows a blue "protected your PC" box, click <b>More info</b>, then <b>Run anyway</b>. The program is one readable script, so you can check it first.</p>
-</section>
-
-<section>
- <h2>What it checks</h2>
- <div class="grid">
-  <div class="card"><b>Hard disk or SSD</b>The most common reason old laptops are slow. Also warns you if the drive is failing.</div>
-  <div class="card"><b>Memory (RAM)</b>How much, what type, free slots, and whether it is soldered and cannot be upgraded.</div>
-  <div class="card"><b>Free disk space</b>Windows crawls when the drive is nearly full.</div>
-  <div class="card"><b>Battery wear</b>Know if a new battery is worth buying.</div>
-  <div class="card"><b>Startup apps</b>A free speed-up.</div>
-  <div class="card"><b>Windows 10 support</b>Security updates ended in 2025. See your options.</div>
+<div class="page">
+<header class="hero">
+ <div class="top">
+  <span>Laptop Upgrade Advisor</span>
+  <a href="https://github.com/karma3241-yes/laptop-upgrade-advisor">Source on GitHub</a>
  </div>
+
+ <h1>Why is your laptop slow? <span class="sub">Find out in 10 seconds.</span></h1>
+ <p class="lede">A free Windows tool that reads your laptop and says, in plain words, what to upgrade or fix. No install. No account. Works offline.</p>
+ <p class="actions">
+  <a class="btn" href="https://github.com/karma3241-yes/laptop-upgrade-advisor/releases/latest">Download (free, Windows)</a>
+  <a class="plain" href="#how">How it works</a>
+ </p>
+ <p class="trust">Open source (MIT) / Read-only / No telemetry / Windows 10 and 11</p>
+
+ <div class="stage" role="group" aria-labelledby="gcap">
+  <div class="num" aria-hidden="true">100%</div>
+  <div class="panel">
+   <div class="phead" aria-hidden="true"><span>Disk 0 (C:)</span><span>Active time</span></div>
+   <svg class="graph" viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label="Illustrative Task Manager disk graph: a hard disk pinned at 100 percent usage, then dropping to near zero after an SSD is installed.">
+    <path class="area" d="M0,11.8 L8,8.1 L16,7.5 L24,8.1 L32,8.3 L40,10 L48,10.9 L56,11.7 L64,9.3 L72,10.7 L80,7.1 L88,10.4 L96,15.1 L104,11.4 L112,11.6 L120,7.1 L128,9 L136,11.3 L144,11.3 L152,7.2 L160,10.1 L168,17.8 L176,10.2 L184,11.4 L192,7.6 L200,11 L208,9.2 L216,8.5 L224,10.6 L232,8.3 L240,10.4 L248,10.8 L256,7.7 L264,8.9 L272,10.7 L280,11.1 L288,10.4 L296,9 L304,10.5 L312,8.8 L320,12 L328,11.1 L336,8.2 L344,11.8 L352,9.8 L360,7.8 L368,10.9 L376,11.7 L384,8.1 L392,7.7 L400,8.1 L408,7.9 L416,11.8 L424,24 L432,10 L440,11.9 L448,11.2 L456,10.9 L464,11.5 L472,11.9 L480,7.6 L488,10.3 L496,11.9 L504,7.4 L512,9.4 L520,8.2 L528,7.4 L536,8 L544,8.5 L552,7.6 L560,11.6 L568,11.8 L576,7.9 L584,11.7 L592,7.8 L600,8.6 L608,7.8 L616,7.5 L624,9.6 L632,11.9 L640,9.6 L648,9.1 L656,9.6 L664,10.3 L672,17.3 L680,7 L688,9 L696,10.9 L704,14.3 L712,56.3 L720,142.6 L728,201.9 L736,198.8 L744,198.1 L752,199.7 L760,198 L768,198.4 L776,201.8 L784,197.3 L792,201.5 L800,200.6 L808,198.4 L816,196.3 L824,196.4 L832,199.8 L840,196.9 L848,198.2 L856,198.6 L864,195.8 L872,195.8 L880,199.4 L888,199.3 L896,197.5 L904,188 L912,195.8 L920,197.4 L928,200.1 L936,198.9 L944,198.8 L952,200.7 L960,201.7 L968,198.3 L976,201.6 L984,188 L992,199.6 L1000,200.6 L1000,220 L0,220 Z"/>
+    <path class="ln" pathLength="1" d="M0,11.8 L8,8.1 L16,7.5 L24,8.1 L32,8.3 L40,10 L48,10.9 L56,11.7 L64,9.3 L72,10.7 L80,7.1 L88,10.4 L96,15.1 L104,11.4 L112,11.6 L120,7.1 L128,9 L136,11.3 L144,11.3 L152,7.2 L160,10.1 L168,17.8 L176,10.2 L184,11.4 L192,7.6 L200,11 L208,9.2 L216,8.5 L224,10.6 L232,8.3 L240,10.4 L248,10.8 L256,7.7 L264,8.9 L272,10.7 L280,11.1 L288,10.4 L296,9 L304,10.5 L312,8.8 L320,12 L328,11.1 L336,8.2 L344,11.8 L352,9.8 L360,7.8 L368,10.9 L376,11.7 L384,8.1 L392,7.7 L400,8.1 L408,7.9 L416,11.8 L424,24 L432,10 L440,11.9 L448,11.2 L456,10.9 L464,11.5 L472,11.9 L480,7.6 L488,10.3 L496,11.9 L504,7.4 L512,9.4 L520,8.2 L528,7.4 L536,8 L544,8.5 L552,7.6 L560,11.6 L568,11.8 L576,7.9 L584,11.7 L592,7.8 L600,8.6 L608,7.8 L616,7.5 L624,9.6 L632,11.9 L640,9.6 L648,9.1 L656,9.6 L664,10.3 L672,17.3 L680,7 L688,9 L696,10.9 L704,14.3 L712,56.3 L720,142.6 L728,201.9 L736,198.8 L744,198.1 L752,199.7 L760,198 L768,198.4 L776,201.8 L784,197.3 L792,201.5 L800,200.6 L808,198.4 L816,196.3 L824,196.4 L832,199.8 L840,196.9 L848,198.2 L856,198.6 L864,195.8 L872,195.8 L880,199.4 L888,199.3 L896,197.5 L904,188 L912,195.8 L920,197.4 L928,200.1 L936,198.9 L944,198.8 L952,200.7 L960,201.7 L968,198.3 L976,201.6 L984,188 L992,199.6 L1000,200.6"/>
+   </svg>
+   <span class="chip" aria-hidden="true">SSD installed</span>
+  </div>
+  <p class="caption" id="gcap">Illustrative graph, not measured data: a hard disk stuck at 100%, then an SSD.</p>
+ </div>
+</header>
+
+<main id="main" class="rest">
+<section id="how">
+ <p class="label">How it works</p>
+ <h2>Three steps, about thirty seconds</h2>
+ <ol class="steps">
+  <li><span>Download the ZIP and unzip it.</span></li>
+  <li><span>Double-click <b>Run-Advisor.bat</b>.</span></li>
+  <li><span>Read the verdict. A report opens in your browser, ranked by impact, with a rough cost and a &ldquo;Free&rdquo; label on fixes that cost nothing.</span></li>
+ </ol>
+ <p class="note">If Windows shows a blue &ldquo;protected your PC&rdquo; box, click <b>More info</b>, then <b>Run anyway</b>. The program is one readable script, so you can check it first.</p>
 </section>
 
 <section>
- <h2>Asking for help online?</h2>
+ <p class="label">What it checks</p>
+ <h2>Six checks, tinted by how much they usually help</h2>
+ <ul class="checks">
+  <li><span class="nm">Hard disk or SSD</span><span class="ds">The most common reason old laptops are slow. Also warns you if the drive is failing.</span><span class="im h5">Highest</span></li>
+  <li><span class="nm">Memory (RAM)</span><span class="ds">How much you have, what type, free slots, and whether it is soldered and cannot be upgraded.</span><span class="im h4">High</span></li>
+  <li><span class="nm">Windows 10 support</span><span class="ds">Security updates ended in 2025. Shows your options.</span><span class="im h3">Medium</span></li>
+  <li><span class="nm">Free disk space</span><span class="ds">Windows crawls when the drive is nearly full.</span><span class="im h3">Medium</span></li>
+  <li><span class="nm">Battery wear</span><span class="ds">Know if a new battery is worth buying.</span><span class="im h2">Lower</span></li>
+  <li><span class="nm">Startup apps</span><span class="ds">Programs that launch with Windows and slow the first minutes.</span><span class="im free">Free fix</span></li>
+ </ul>
+ <p class="legend">Tint follows the order the tool ranks fixes in: orange helps most, green costs nothing. The word is always written out too.</p>
+</section>
+
+<section>
+ <p class="label">Asking for help</p>
+ <h2>Paste it in your post</h2>
  <p>The tool copies a short summary to your clipboard. Paste it in a forum or Reddit post and people can help you faster. It contains no name, serial number or personal data.</p>
  <pre>Memory (RAM): 3.9 GB (DDR3, 1 free slot)
 Main drive:   HDD, 465 GB, health: Healthy
@@ -85,8 +95,9 @@ Verdict: Biggest win: Replace the hard disk with an SSD.</pre>
 </section>
 
 <section>
- <h2>Guides</h2>
- <ul>
+ <p class="label">Guides</p>
+ <h2>Before you buy anything</h2>
+ <ul class="glist">
   <li><a href="ssd-or-ram-upgrade-first.html">SSD or more RAM: which laptop upgrade first?</a></li>
   <li><a href="is-my-laptop-ram-soldered.html">Is my laptop RAM soldered? How to check in 1 minute</a></li>
   <li><a href="windows-10-ended-old-laptop.html">Windows 10 support ended: what to do with your old laptop</a></li>
@@ -94,20 +105,20 @@ Verdict: Biggest win: Replace the hard disk with an SSD.</pre>
 </section>
 
 <section>
+ <p class="label">Questions</p>
  <h2>Common questions</h2>
  <details open><summary>Why is my laptop so slow?</summary><p>On older laptops the usual causes are a spinning hard disk instead of an SSD, 4 GB of RAM or less, a nearly full drive, too many startup programs, and a worn-out battery. The advisor checks all of them and ranks them by impact.</p></details>
  <details><summary>Should I upgrade RAM or an SSD first?</summary><p>If Windows starts from a hard disk, do the SSD first: it usually makes the biggest difference. If you already have an SSD and only 4 GB of RAM, add memory next, as long as it is not soldered on.</p></details>
- <details><summary>Can I upgrade the RAM in my laptop?</summary><p>Often, but many thin laptops have soldered RAM. Low-power memory (LPDDR) is almost always soldered. Check your manual and search your model name plus "RAM upgrade".</p></details>
+ <details><summary>Can I upgrade the RAM in my laptop?</summary><p>Often, but many thin laptops have soldered RAM. Low-power memory (LPDDR) is almost always soldered. Check your manual and search your model name plus &ldquo;RAM upgrade&rdquo;.</p></details>
  <details><summary>Is it worth upgrading an old laptop?</summary><p>Usually, if the fix is an SSD (roughly $25-60) or more RAM (roughly $15-40) and the processor is not extremely old. A laptop processor normally cannot be upgraded.</p></details>
  <details><summary>Windows 10 support ended. What now?</summary><p>Microsoft ended free Windows 10 support on October 14, 2025. If your laptop is eligible, upgrade to Windows 11 in Windows Update. If the processor is too old, a lightweight Linux such as Linux Mint Xfce is a free, safe alternative.</p></details>
  <details><summary>Is it safe?</summary><p>It is read-only: it changes nothing, makes no network connections and has no telemetry. The whole tool is one script you can read on GitHub.</p></details>
 </section>
 </main>
 
-<footer><div class="wrap">
- Laptop Upgrade Advisor is free and open source under the <a href="https://github.com/karma3241-yes/laptop-upgrade-advisor/blob/main/LICENSE">MIT license</a>.
- Prices are rough US-dollar estimates. Written with the help of AI tools (Claude) and reviewed by its author.
- <a href="https://github.com/karma3241-yes/laptop-upgrade-advisor/issues">Report a problem or suggest an idea</a>.
-</div></footer>
+<footer>
+ <p>Laptop Upgrade Advisor is free and open source under the <a href="https://github.com/karma3241-yes/laptop-upgrade-advisor/blob/main/LICENSE">MIT license</a>. Prices are rough US-dollar estimates. Written with the help of AI tools (Claude) and reviewed by its author. <a href="https://github.com/karma3241-yes/laptop-upgrade-advisor/issues">Report a problem or suggest an idea</a>.</p>
+</footer>
+</div>
 </body>
 </html>
