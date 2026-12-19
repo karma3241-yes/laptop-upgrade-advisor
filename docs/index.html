@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why is my laptop slow? Free tool tells you what to upgrade - Laptop Upgrade Advisor</title>
+<meta name="description" content="Free, open-source Windows tool that tells you in plain language why your laptop is slow and what to upgrade: SSD, RAM, battery. No install, offline, private.">
+<link rel="canonical" href="https://karma3241-yes.github.io/laptop-upgrade-advisor/">
+<meta property="og:title" content="Why is my laptop slow? Find out in 10 seconds">
+<meta property="og:description" content="Free, open-source, offline. Tells you whether to upgrade the SSD, RAM or battery, in plain language.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://karma3241-yes.github.io/laptop-upgrade-advisor/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Laptop Upgrade Advisor","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/license/mit","url":"https://karma3241-yes.github.io/laptop-upgrade-advisor/","downloadUrl":"https://github.com/karma3241-yes/laptop-upgrade-advisor/releases/latest","description":"Read-only Windows tool that explains why a laptop is slow and which upgrade or free fix will help most."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Why is my laptop so slow?","acceptedAnswer":{"@type":"Answer","text":"On older laptops the most common causes are a spinning hard disk instead of an SSD, too little RAM (4 GB or less), a nearly full drive, too many programs starting with Windows, and a worn-out battery. Laptop Upgrade Advisor checks all of these and ranks them by impact."}},
+{"@type":"Question","name":"Should I upgrade RAM or an SSD first?","acceptedAnswer":{"@type":"Answer","text":"If your laptop starts Windows from a hard disk, upgrade to an SSD first: it usually makes the biggest difference. If you already have an SSD and only 4 GB of RAM, add memory next, provided the RAM is not soldered to the board."}},
+{"@type":"Question","name":"Can I upgrade the RAM in my laptop?","acceptedAnswer":{"@type":"Answer","text":"Often yes, but many thin laptops have soldered RAM that cannot be changed. Low-power memory types (LPDDR) are almost always soldered. Check your model's manual, and search your model name plus RAM upgrade."}},
+{"@type":"Question","name":"Is it worth upgrading an old laptop?","acceptedAnswer":{"@type":"Answer","text":"Usually yes if the fix is an SSD (about 25 to 60 US dollars) or more RAM (about 15 to 40 US dollars) and the processor is not extremely old. A processor cannot normally be upgraded in a laptop."}},
+{"@type":"Question","name":"What should I do now that Windows 10 support has ended?","acceptedAnswer":{"@type":"Answer","text":"Microsoft ended free support for Windows 10 on October 14, 2025. If your laptop is eligible, upgrade to Windows 11 through Windows Update. If the processor is too old, a lightweight Linux such as Linux Mint Xfce is a free way to keep using it safely."}}
+]}
+</script>
+<style>
+ :root{--ink:#14202e;--mut:#5a6878;--bg:#f5f7fa;--blue:#0f4c81;--green:#1f8f55}
+ *{box-sizing:border-box} body{margin:0;font-family:Segoe UI,system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+ .wrap{max-width:780px;margin:0 auto;padding:0 20px}
+ header{background:var(--blue);color:#fff;padding:56px 0 48px}
+ h1{font-size:2.2rem;line-height:1.2;margin:0 0 12px} header p{font-size:1.2rem;margin:0 0 24px;opacity:.95}
+ .btn{display:inline-block;background:#fff;color:var(--blue);font-weight:700;padding:14px 26px;border-radius:10px;text-decoration:none;font-size:1.1rem}
+ .btn.alt{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
+ .badges{margin-top:18px;font-size:.9rem;opacity:.9}
+ section{padding:34px 0} h2{font-size:1.5rem;margin:0 0 12px}
+ ol li{margin-bottom:6px} pre{background:#0e1b2a;color:#d7e3f1;padding:16px;border-radius:10px;overflow:auto;font-size:.88rem}
+ .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+ .card{background:#fff;border-radius:12px;padding:16px;border:1px solid #e3e8ee}
+ .card b{display:block;margin-bottom:4px}
+ details{background:#fff;border:1px solid #e3e8ee;border-radius:10px;padding:12px 16px;margin-bottom:10px}
+ summary{font-weight:600;cursor:pointer}
+ footer{color:var(--mut);font-size:.9rem;padding:30px 0 50px}
+ a{color:var(--blue)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <h1>Why is your laptop slow?<br>Find out in 10 seconds.</h1>
+ <p>A free tool that tells you in plain language what to upgrade or fix on your Windows laptop. No install. No account. Works offline.</p>
+ <a class="btn" href="https://github.com/karma3241-yes/laptop-upgrade-advisor/releases/latest">Download (free, Windows)</a>
+ <a class="btn alt" href="https://github.com/karma3241-yes/laptop-upgrade-advisor">View source code</a>
+ <div class="badges">Open source (MIT) &middot; Read-only &middot; No telemetry &middot; Windows 10 &amp; 11</div>
+</div></header>
+
+<main class="wrap">
+<section>
+ <h2>How it works</h2>
+ <ol>
+  <li>Download the ZIP and unzip it.</li>
+  <li>Double-click <b>Run-Advisor.bat</b>.</li>
+  <li>Read the verdict. A report opens in your browser, ranked by impact, with a rough cost and a "Free" label on fixes that cost nothing.</li>
+ </ol>
+ <p>If Windows shows a blue "protected your PC" box, click <b>More info</b>, then <b>Run anyway</b>. The program is one readable script, so you can check it first.</p>
+</section>
+
+<section>
+ <h2>What it checks</h2>
+ <div class="grid">
+  <div class="card"><b>Hard disk or SSD</b>The most common reason old laptops are slow. Also warns you if the drive is failing.</div>
+  <div class="card"><b>Memory (RAM)</b>How much, what type, free slots, and whether it is soldered and cannot be upgraded.</div>
+  <div class="card"><b>Free disk space</b>Windows crawls when the drive is nearly full.</div>
+  <div class="card"><b>Battery wear</b>Know if a new battery is worth buying.</div>
+  <div class="card"><b>Startup apps</b>A free speed-up.</div>
+  <div class="card"><b>Windows 10 support</b>Security updates ended in 2025. See your options.</div>
+ </div>
+</section>
+
+<section>
+ <h2>Asking for help online?</h2>
+ <p>The tool copies a short summary to your clipboard. Paste it in a forum or Reddit post and people can help you faster. It contains no name, serial number or personal data.</p>
+ <pre>Memory (RAM): 3.9 GB (DDR3, 1 free slot)
+Main drive:   HDD, 465 GB, health: Healthy
+Verdict: Biggest win: Replace the hard disk with an SSD.</pre>
+</section>
+
+<section>
+ <h2>Common questions</h2>
+ <details open><summary>Why is my laptop so slow?</summary><p>On older laptops the usual causes are a spinning hard disk instead of an SSD, 4 GB of RAM or less, a nearly full drive, too many startup programs, and a worn-out battery. The advisor checks all of them and ranks them by impact.</p></details>
+ <details><summary>Should I upgrade RAM or an SSD first?</summary><p>If Windows starts from a hard disk, do the SSD first: it usually makes the biggest difference. If you already have an SSD and only 4 GB of RAM, add memory next, as long as it is not soldered on.</p></details>
+ <details><summary>Can I upgrade the RAM in my laptop?</summary><p>Often, but many thin laptops have soldered RAM. Low-power memory (LPDDR) is almost always soldered. Check your manual and search your model name plus "RAM upgrade".</p></details>
+ <details><summary>Is it worth upgrading an old laptop?</summary><p>Usually, if the fix is an SSD (roughly $25-60) or more RAM (roughly $15-40) and the processor is not extremely old. A laptop processor normally cannot be upgraded.</p></details>
+ <details><summary>Windows 10 support ended. What now?</summary><p>Microsoft ended free Windows 10 support on October 14, 2025. If your laptop is eligible, upgrade to Windows 11 in Windows Update. If the processor is too old, a lightweight Linux such as Linux Mint Xfce is a free, safe alternative.</p></details>
+ <details><summary>Is it safe?</summary><p>It is read-only: it changes nothing, makes no network connections and has no telemetry. The whole tool is one script you can read on GitHub.</p></details>
+</section>
+</main>
+
+<footer><div class="wrap">
+ Laptop Upgrade Advisor is free and open source under the <a href="https://github.com/karma3241-yes/laptop-upgrade-advisor/blob/main/LICENSE">MIT license</a>.
+ Prices are rough US-dollar estimates. Written with the help of AI tools (Claude) and reviewed by its author.
+ <a href="https://github.com/karma3241-yes/laptop-upgrade-advisor/issues">Report a problem or suggest an idea</a>.
+</div></footer>
+</body>
+</html>

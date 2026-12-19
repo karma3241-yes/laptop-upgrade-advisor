@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karma3241-yes.github.io/laptop-upgrade-advisor/sitemap.xml

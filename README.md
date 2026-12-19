@@ -4,6 +4,8 @@
 
 Free, open source, private. No install. No admin rights. No internet. No account.
 
+**Website: https://karma3241-yes.github.io/laptop-upgrade-advisor/**
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-brightgreen)
@@ -99,6 +101,13 @@ The design and the reasoning behind it are in
 - [ ] "Why is my Wi-Fi slow?" explainer
 - [ ] Translations
 - [ ] Linux support
+
+## How it was made
+
+This project was written with the help of AI tools (Claude, by Anthropic) and directed,
+tested and published by its author. Everything is open: read the code, the
+[design doc](docs/superpowers/specs/2026-12-20-laptop-upgrade-advisor-design.md) and the tests,
+and report anything that looks wrong.
 
 ## License
 
