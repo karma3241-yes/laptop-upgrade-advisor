@@ -6,6 +6,7 @@ Free, open source, private. No install. No admin rights. No internet. No account
 
 **Website and guides: https://karma3241-yes.github.io/laptop-upgrade-advisor/**
 
+[![tests](https://github.com/karma3241-yes/laptop-upgrade-advisor/actions/workflows/test.yml/badge.svg)](https://github.com/karma3241-yes/laptop-upgrade-advisor/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-brightgreen)
@@ -66,6 +67,8 @@ user name, serial number or IP address.
 
 ## Privacy and safety
 
+- **Exactly what it reads** is listed in [docs/WHAT-IT-READS.md](docs/WHAT-IT-READS.md), and tests
+  check on every change that the script stays offline and read-only.
 - **Read-only.** It never changes, installs, or deletes anything.
 - **Offline.** It makes no network connections and has no telemetry. Read the code to check.
 - **Local report.** Files are written to your Desktop only (`Laptop-Advisor-Report.html` / `.txt`).

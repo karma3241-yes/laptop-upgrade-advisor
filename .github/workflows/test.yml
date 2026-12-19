@@ -1,0 +1,18 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit and safety tests
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tests\Test-Findings.ps1
+      - name: Smoke test on the runner's hardware
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File advisor.ps1 -NoOpen -NoClipboard -OutDir $env:RUNNER_TEMP

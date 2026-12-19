@@ -61,5 +61,18 @@ Assert 'text contains repo link' ($txt -like "*$script:RepoUrl*")
 Assert 'html is a full document' ($html -like '<!DOCTYPE html>*' -and $html -like '*</html>*')
 Assert 'no computer or user name in text' ($txt -notlike "*$env:COMPUTERNAME*" -and $txt -notlike "*$env:USERNAME*")
 
+Write-Host 'Safety: the script stays offline, read-only and ASCII-only'
+$src = Get-Content "$PSScriptRoot\..\advisor.ps1" -Raw
+Assert 'no network commands' ($src -notmatch 'Invoke-WebRequest|Invoke-RestMethod|WebClient|Start-BitsTransfer|Net\.Sockets|\bcurl\b|\bwget\b')
+Assert 'no system-changing commands' ($src -notmatch 'Set-ItemProperty|New-ItemProperty|reg add|netsh|Stop-Service|Install-|Set-ExecutionPolicy')
+Assert 'ASCII only (PowerShell 5.1 safe)' ($src -notmatch '[^\x00-\x7F]')
+
+Write-Host 'Real hardware read does not crash and returns the key fields'
+$real = Get-LaptopFacts
+Assert 'model present' (-not [string]::IsNullOrWhiteSpace($real.Model))
+Assert 'RAM readable' ($real.RamTotalGB -gt 0)
+$realFindings = @(Get-Findings $real)
+Assert 'every real finding has a title, advice and cost' (@($realFindings | Where-Object { -not $_.Title -or -not $_.Action -or -not $_.Cost }).Count -eq 0)
+
 if ($script:fail -gt 0) { Write-Host "`n$script:fail test(s) failed" -ForegroundColor Red; exit 1 }
 Write-Host "`nAll tests passed" -ForegroundColor Green
