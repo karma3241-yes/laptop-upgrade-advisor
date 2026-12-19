@@ -4,7 +4,7 @@
 
 Free, open source, private. No install. No admin rights. No internet. No account.
 
-**Website: https://karma3241-yes.github.io/laptop-upgrade-advisor/**
+**Website and guides: https://karma3241-yes.github.io/laptop-upgrade-advisor/**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)
